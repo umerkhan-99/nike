@@ -104,9 +104,9 @@ nav a:hover {
     transition: transform 0.3s;
 }
 
-.product-card img {
+/* .product-card img {
     width: 100%;
-}
+} */
 
 .product-card h3 {
     margin: 15px 0 10px;
@@ -118,11 +118,6 @@ nav a:hover {
 
 .product-card:hover {
     transform: translateY(-10px);
-}
-
-img {
-    width: auto;
-    height: 150px;
 }
 
 /* Footer */
